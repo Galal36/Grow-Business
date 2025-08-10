@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python / Django
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+.pnp
+.pnp.js
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,16 @@
+{
+    "company_name": "Another New Company",
+    "email": "another@example.com",
+    "password": "Comp1234"
+}
+
+
+{
+superuser:
+ admin@gmail.com
+ pass:admin124
+
+
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1NDg4Njc5MCwiaWF0IjoxNzU0ODAwMzkwLCJqdGkiOiJmMWFiNzZlOWQ5ZmE0YmViOGZhOTU4NTIwZDYxODg5NyIsInVzZXJfaWQiOiIyIn0.dbjI8SUi-ayTgrsuZ9mCgaBnpYdXRixwmCMSddmxeW4",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU0ODAwNjkwLCJpYXQiOjE3NTQ4MDAzOTAsImp0aSI6IjE4ZWRkYmUxZmUxMTQxNzE5MWE1MmZlZGZlODExYTA2IiwidXNlcl9pZCI6IjIifQ.uZ_XDm-V5hKz_6yhRhL_x4rJB6G2zXPI6outOxbzW2o"
+}

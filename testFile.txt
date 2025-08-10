@@ -1,0 +1,12 @@
+jalal@jalal-Inspiron-3593:~/PycharmProjects/hiring_quest$ sudo systemctl stop postgresql
+jalal@jalal-Inspiron-3593:~/PycharmProjects/hiring_quest$ sudo systemctl disable postgresql
+Synchronizing state of postgresql.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable postgresql
+Removed "/etc/systemd/system/multi-user.target.wants/postgresql.service".
+jalal@jalal-Inspiron-3593:~/PycharmProjects/hiring_quest$ docker compose up
+WARN[0000] /home/jalal/PycharmProjects/hiring_quest/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion 
+[+] Running 1/1
+ ✔ Container hiring_quest-frontend-1  Running                      0.0s 
+Attaching to backend-1, db-1, frontend-1
+Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint hiring_quest-backend-1 (5093c9c28b1c8a35aec8f6471de5b3a7d3f207e69f236fc369b7f44efc8a8725): Bind for 0.0.0.0:8000 failed: port is already allocated
+

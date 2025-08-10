@@ -1,0 +1,41 @@
+# docker-compose.yml
+version: '3.8'
+services:
+  db:
+    image: postgres:14-alpine
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    environment:
+      - POSTGRES_USER=eshtarek_user
+      - POSTGRES_PASSWORD=eshtarek_password
+      - POSTGRES_DB=eshtarek_db
+    ports:
+      - "5432:5432"
+  backend:
+    build: ./backend
+    command: python manage.py runserver 0.0.0.0:8000
+    env_file: # <-- ADD THIS SECTION
+    - ./.env
+
+    volumes:
+      - ./backend:/app
+    ports:
+      - "8000:8000"
+    environment:
+      - POSTGRES_USER=eshtarek_user
+      - POSTGRES_PASSWORD=eshtarek_password
+      - POSTGRES_DB=eshtarek_db
+      - POSTGRES_HOST=db
+    depends_on:
+      - db
+  frontend:
+    build: ./frontend
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "3000:3000"
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+volumes:
+  postgres_data:

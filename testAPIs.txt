@@ -1,0 +1,18 @@
+Test Plan as an admin 
+Log in as the Superuser:
+
+In your API client (Postman), send a POST request to /api/auth/login/ with the superuser's email and password to get an admin-level JWT access token.
+
+Test the Plan Endpoints (using the admin token):
+
+Remember to add the admin's Bearer access token to the Authorization header for all these requests.
+
+Create a Plan: POST to http://localhost:8000/api/admin/plans/
+
+Body: { "name": "Pro Plan", "price": "29.99", "max_users": 10 }
+
+List All Plans: GET from http://localhost:8000/api/admin/plans/
+
+Update a Plan: PUT to http://localhost:8000/api/admin/plans/<plan_id>/
+
+Delete a Plan: DELETE from http://localhost:8000/api/admin/plans/<plan_id>/
